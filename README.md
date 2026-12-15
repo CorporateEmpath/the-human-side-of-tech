@@ -10,6 +10,11 @@ Free AI skills that keep humans in charge of the machine.
 - **[human-judgment-check](human-judgment-check/SKILL.md)** — the human makes the call, not the AI.
 - **[cognitive-offload-guard](cognitive-offload-guard/SKILL.md)** — use AI without losing your own thinking.
 
+## Talking to Machines
+
+- **[token-system-viewer](token-system-viewer/SKILL.md)** — see the system behind your prompt: tokens, context, cost, and what the model actually sees.
+- **[dual-audience-aligner](dual-audience-aligner/SKILL.md)** — one idea, two versions: one for people, one for machines. Same voice.
+
 ## AI at Work
 
 - **[ai-disruption-navigator](ai-disruption-navigator/SKILL.md)** — what AI is really changing in your work, and what to do next.
@@ -20,8 +25,9 @@ Free AI skills that keep humans in charge of the machine.
 - **[palantir-aip](palantir-aip/SKILL.md)** — for the builders. Ontology, Actions, Workflow Builder, AIP Logic, Evals, governance.
 - **[palantir-aip-explainer](palantir-aip-explainer/SKILL.md)** — for everyone else. The same system in plain words.
 
-## Accessibility
+## Neurodivergent Minds
 
+- **[neuro-mindmapper](neuro-mindmapper/SKILL.md)** — scattered thoughts in, one doable next step out. No forced straight lines.
 - **[dyslexia-companion](dyslexia-companion/SKILL.md)** — translate, don't colonize. AI support for dyslexic adults that keeps their voice.
 
 ## How to use
