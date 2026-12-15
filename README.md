@@ -19,6 +19,7 @@ Free AI skills that keep humans in charge of the machine.
 
 - **[ai-disruption-navigator](ai-disruption-navigator/SKILL.md)** — what AI is really changing in your work, and what to do next.
 - **[ai-code-logic-review](ai-code-logic-review/SKILL.md)** — catches AI code that runs fine and does the wrong thing.
+- **[ship-gate](ship-gate/SKILL.md)** — too many ideas isn't the problem. Too few finish lines is. Pick, protect, test, publish.
 
 ## Palantir AIP
 
