@@ -37,6 +37,12 @@ Most AI just talks. Palantir-style systems are designed to *do* things safely in
 - **Fiduciary Responsibility**: When an agent acts for someone, it has a duty of care. Build in human oversight, logging, and “ask first” rules for important decisions.
 - **Human-in-the-Loop**: Always design with places where a person reviews or approves high-stakes actions.
 
+## Before You Start: Get a Free Account
+You don't need an account to learn from this skill. You do need one to build on Palantir.
+1. Go to build.palantir.com and sign up for the free AIP Developer Tier. No company email needed.
+2. It's free. It's open in select countries (currently the US, UK, Canada and India); everyone else can join the waitlist.
+3. Once you're in, ask AIP Assist (built into the platform) anything you're stuck on, and browse AIP Now for ready-made examples.
+
 ## How to Start Building a Simple Agent (Non-Techie Version)
 1. Describe the job in plain English.
 2. Let the system suggest the flow.
