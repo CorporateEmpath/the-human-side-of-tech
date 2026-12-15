@@ -1,21 +1,24 @@
-# Human Voice of Tech: AI Skills
+# The Human Side of Tech
 
 AI is serious tech. Serious tech deserves a translator.
 
 Free AI skills that keep humans in charge of the machine.
 
+## Ethical AI
+
+- **[fiduciary-ai-reviewer](fiduciary-ai-reviewer/SKILL.md)** — is this AI working for you, or for someone else?
+- **[human-judgment-check](human-judgment-check/SKILL.md)** — the human makes the call, not the AI.
+- **[cognitive-offload-guard](cognitive-offload-guard/SKILL.md)** — use AI without losing your own thinking.
+
+## AI at Work
+
+- **[ai-disruption-navigator](ai-disruption-navigator/SKILL.md)** — what AI is really changing in your work, and what to do next.
+- **[ai-code-logic-review](ai-code-logic-review/SKILL.md)** — catches AI code that runs fine and does the wrong thing.
+
 ## Palantir AIP
 
 - **[palantir-aip](palantir-aip/SKILL.md)** — for the builders. Ontology, Actions, Workflow Builder, AIP Logic, Evals, governance.
 - **[palantir-aip-explainer](palantir-aip-explainer/SKILL.md)** — for everyone else. The same system in plain words.
-
-## Human judgment and AI
-
-- **[human-judgment-check](human-judgment-check/SKILL.md)** — the human makes the call, not the AI.
-- **[fiduciary-ai-reviewer](fiduciary-ai-reviewer/SKILL.md)** — is this AI working for you, or for someone else?
-- **[cognitive-offload-guard](cognitive-offload-guard/SKILL.md)** — use AI without losing your own thinking.
-- **[ai-disruption-navigator](ai-disruption-navigator/SKILL.md)** — what AI is really changing in your work, and what to do next.
-- **[ai-code-logic-review](ai-code-logic-review/SKILL.md)** — catches AI code that runs fine and does the wrong thing.
 
 ## Accessibility
 
