@@ -15,4 +15,4 @@ Download the `SKILL.md` file you want and add it as a skill in your AI assistant
 
 Debbie Codinach - HeartwareAI. The Human Voice of Tech. Bridging psychology and technology so humans and machines understand each other.
 
-[heartwareai.com](https://www.heartwareai.com)
+[debbiecodinach.com](https://debbiecodinach.com)
