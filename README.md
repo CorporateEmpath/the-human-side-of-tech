@@ -23,8 +23,8 @@ Free AI skills that keep humans in charge of the machine.
 
 ## Palantir AIP
 
-- **[palantir-aip](palantir-aip/SKILL.md)** — for the builders. Ontology, Actions, Workflow Builder, AIP Logic, Evals, governance.
-- **[palantir-aip-explainer](palantir-aip-explainer/SKILL.md)** — for everyone else. The same system in plain words.
+- **[palantir-aip-human-voice](palantir-aip-human-voice/SKILL.md)** — Palantir in plain words, for the room that doesn't speak Palantir. Every major term translated, with the analogy, where the analogy breaks, and the line to say out loud. Turns it into one-look diagrams and short decks for leadership.
+- **[palantir-aip](palantir-aip/SKILL.md)** — for the builders. Ontology, Actions, AIP Logic, Chatbot Studio, Evals, governance.
 
 ## Neurodivergent Minds
 
@@ -33,7 +33,9 @@ Free AI skills that keep humans in charge of the machine.
 
 ## How to use
 
-Download the `SKILL.md` file you want and add it as a skill in your AI assistant (Grok, Claude, or any tool that supports skills). Or copy the text into your assistant's custom instructions.
+Download the skill folder you want and add it as a skill in your AI assistant (Claude, Grok, or any tool that supports skills). Most are a single `SKILL.md` file; palantir-aip-human-voice also has a `references` and `assets` folder, so take the whole folder.
+
+Want to build on Palantir, not just understand it? The AIP Developer Tier is free at build.palantir.com.
 
 ## Made by
 
