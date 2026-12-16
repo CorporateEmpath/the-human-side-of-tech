@@ -9,6 +9,7 @@ Free AI skills that keep humans in charge of the machine.
 - **[fiduciary-ai-reviewer](fiduciary-ai-reviewer/SKILL.md)** — is this AI working for you, or for someone else?
 - **[human-judgment-check](human-judgment-check/SKILL.md)** — the human makes the call, not the AI.
 - **[cognitive-offload-guard](cognitive-offload-guard/SKILL.md)** — use AI without losing your own thinking.
+- **[hidden-variable](hidden-variable/SKILL.md)** — you can audit the weights and the data. Not the person who decided what "good" means. This asks the questions builders skip.
 
 ## Talking to Machines
 
